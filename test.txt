@@ -3,3 +3,5 @@ Dies ist meine erste mit Git erstellte Datei.
 Tschüss.
 
 Dies ist meine erste Editierung.
+
+Dies ist meine zweite Editierung.
