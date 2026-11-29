@@ -1,0 +1,3 @@
+Hallo. 
+Dies ist meine erste mit Git erstellte Datei.
+Tschüss.
