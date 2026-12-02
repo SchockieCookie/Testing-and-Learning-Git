@@ -7,3 +7,4 @@ Dies ist meine erste Editierung.
 Dies ist meine zweite Editierung.
 
 Dies ist ein bewusster Merge-Konflikt.
+
