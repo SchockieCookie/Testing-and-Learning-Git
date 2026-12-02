@@ -5,3 +5,5 @@ Tschüss.
 Dies ist meine erste Editierung.
 
 Dies ist meine zweite Editierung.
+
+Hallo. Bewusster Merge-Konflikt.
